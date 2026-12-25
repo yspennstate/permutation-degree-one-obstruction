@@ -1,5 +1,7 @@
 # Exact free norm bounds fail for permutation matrices at degree one
 
+Zenodo: [doi:10.5281/zenodo.24386784](https://doi.org/10.5281/zenodo.24386784) (all versions).
+
 Yitzchak Shmalo
 
 For every size N ≥ 2, every r ≥ 2 and every r-tuple of N × N permutation matrices, there is a self-adjoint
