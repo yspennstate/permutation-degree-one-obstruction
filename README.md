@@ -13,7 +13,7 @@ convergence for polynomials of degree at most q(N).
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check_obstruction.py`: for N = 2, ..., 5 and every ordered pair of N × N permutation matrices, builds the test
   vector of Lemma 3.1, checks the Rayleigh quotient bound of Theorem 1.1, and checks that some member of the set
   of Corollary 1.2 has norm at least 2 + 1/(N−1)^4 on the complement of the constants. This is the left inequality
